@@ -1,31 +1,92 @@
-# ▲ / next-forge
+Event Manager
 
-**Production-grade Turborepo template for Next.js apps.**
+A modern web app to create, manage, and track events, built with **Next.js 15**, **React 18**, **Tailwind CSS**, and **Zustand** for state management.
 
-<div>
-  <img src="https://img.shields.io/npm/dy/next-forge" alt="" />
-  <img src="https://img.shields.io/npm/v/next-forge" alt="" />
-  <img src="https://img.shields.io/github/license/vercel/next-forge" alt="" />
-</div>
+Events are persisted to the browser's **localStorage**, so your data stays even after refreshing.
 
-## Overview
+---
 
-[next-forge](https://github.com/vercel/next-forge) is a [Next.js](https://nextjs.org/) project boilerplate for modern web application. It is designed to be a comprehensive starting point for new apps, providing a solid, opinionated foundation with a minimal amount of configuration.
+## Features
 
-## Getting Started
+- Add, edit, and delete events.
+- Real-time search and filtering.
+- Event status labels: Past, Today, Soon, Upcoming.
+- Responsive UI with Tailwind CSS.
+- Persisted state using Zustand and localStorage.
+- Fully client-side with lightweight dependencies.
 
-Clone the repo using:
+---
 
-```sh
-npx next-forge@latest init
+## Tech Stack
+
+- **Next.js 15** – App router, server/client components.
+- **React 18** – UI components.
+- **Tailwind CSS** – Utility-first styling.
+- **Zustand** – Global state management with persistence.
+- **TypeScript** – Type safety (optional, app can run without editing tsconfig).
+- **pnpm** – Fast package management.
+
+---
+
+## Installation
+
+1. Clone the repo:
+
+```bash
+git clone https://github.com/VishalXDev/Event-Manager-1.git
+cd Event-Manager_new/apps/web
+Install dependencies:
+
+bash
+Copy
+Edit
+pnpm install
+Run the development server:
+
+bash
+Copy
+Edit
+pnpm dev
+Open your browser at http://localhost:3000/events
+
+Project Structure
+bash
+Copy
+Edit
+apps/web/
+├─ src/
+│  ├─ app/
+│  │  ├─ components/      # EventForm, EventList, UI components
+│  │  ├─ events/          # Events page
+│  │  └─ globals.css      # Tailwind CSS styles
+│  ├─ stores/             # Zustand store for events
+│  └─ ...
+├─ package.json
+├─ tsconfig.json
+└─ ...
+Usage
+Add Event – Fill in the name and date in the form.
+
+Search – Filter events by name.
+
+Delete – Remove events with a single click.
+
+Event Status – Automatically labeled based on date.
+
+Screenshots
+Landing Page
+
+
+Events Page
+
+
+Notes
+Events are saved to localStorage.
+
+Tailwind requires content paths to match your source files.
+
+Make sure to run pnpm dev from the apps/web directory.
+
+License
+MIT License © VishalXDev
 ```
-
-Then read the [docs](https://www.next-forge.com/docs) for more information.
-
-## Contributors
-
-<a href="https://github.com/vercel/next-forge/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=vercel/next-forge" />
-</a>
-
-Made with [contrib.rocks](https://contrib.rocks).
